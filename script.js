@@ -128,9 +128,11 @@ const vendasDoDia = [
 // 2. Lembre-se de definir o valor inicial do acumulador como 0 .
 // 3. Armazene o resultado em uma constante faturamentoTotal e exiba no console:
 // "Faturamento total do dia: R$ [faturamentoTotal]" .
+ 
+const faturamentoTotal = vendasDoDia.reduce((acumulador, venda) =>
+acumulador + venda.valor, 0);
 
-
-
+console.log("Faturamento total do dia: R$", faturamentoTotal);
 
 //ATIVIDADE 6
 // Exercício 6: Comparativo Prático (.forEach() vs .map())
@@ -150,3 +152,13 @@ const funcionarios = ["ana.silva", "carlos.souza", "beatriz.lima"];
 // 3. Pergunta de fixação (para responder em comentário no código): Com base no que foi
 // exibido no console, qual é a diferença fundamental entre o que .forEach() e .map()
 // devolvem após executarem?
+
+const listaComForEach = funcionarios.forEach ((nomes) => {
+return funcionarios + "@empresa.com.br"});
+ console.log( listaComForEach);
+
+ const listaComMap = funcionarios.map((nomes)=>{
+return funcionarios + "@empresa.com.br"});
+console.log(listaComMap);
+
+ 
